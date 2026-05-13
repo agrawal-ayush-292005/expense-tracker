@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="header">
+
+            <h1>Expense Tracker</h1>
+
+            <p>
+                Track your daily expenses easily
+            </p>
+
+        </div>
+
+
+        <!-- BALANCE -->
+        <div class="balance-box">
+
+            <h2>Total Balance</h2>
+
+            <h1>
+                ₹<span id="total">0</span>
+            </h1>
+
+        </div>
+
+
+        <!-- FORM -->
+        <form id="expenseForm">
+
+            <!-- TITLE -->
+            <input
+                type="text"
+                id="title"
+                placeholder="Expense Title"
+                required
+            >
+
+
+            <!-- AMOUNT -->
+            <input
+                type="number"
+                id="amount"
+                placeholder="Amount"
+                required
+            >
+
+
+            <!-- CATEGORY -->
+            <select id="category">
+
+                <option value="Food">
+                    Food
+                </option>
+
+                <option value="Travel">
+                    Travel
+                </option>
+
+                <option value="Shopping">
+                    Shopping
+                </option>
+
+                <option value="Bills">
+                    Bills
+                </option>
+
+                <option value="Entertainment">
+                    Entertainment
+                </option>
+
+            </select>
+
+
+            <!-- TYPE -->
+            <select id="type">
+
+                <option value="Expense">
+                    Expense
+                </option>
+
+                <option value="Income">
+                    Income
+                </option>
+
+            </select>
+
+
+            <!-- DATE -->
+            <input
+                type="date"
+                id="date"
+            >
+
+
+            <!-- NOTES -->
+            <textarea
+                id="notes"
+                placeholder="Write notes..."
+            ></textarea>
+
+
+            <!-- BUTTON -->
+            <button type="submit">
+
+                Add Transaction
+
+            </button>
+
+        </form>
+
+
+        <!-- EXPENSE LIST -->
+        <div id="expenseList">
+
+            <p id="emptyMessage">
+                No transactions yet
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
